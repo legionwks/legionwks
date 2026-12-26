@@ -33,7 +33,7 @@ itens de caçador, armaduras por partes e muito mais por vir.
 
 ## 📺 Acompanhe
 
-- **TikTok:** [@legionwks2](https://www.tiktok.com/@legionwks2) — processo,
+- **Instagram:** [@legionwks2](https://www.instagram.com/legionwks2) — processo,
   bastidores e novidades do jogo
 
 ---
